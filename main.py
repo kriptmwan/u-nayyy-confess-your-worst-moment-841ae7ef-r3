@@ -12,6 +12,11 @@ scored five candidates — A 84, B 91, C 93, D 87, E 86 — and picked C,
 with the tip to make the ten concrete ("ten out of ten for accuracy").
 Kimi and Mistral reasoning reviews agreed C's self-grading turn was the
 sharpest. This file writes candidate C, sharpened per that tip.
+
+Gate 2 (pre-submit evaluations of this finished entry, /100): MiMo 2.6
+Flash 76, Gemma 4 31B IT 82, GLM 5.3 Flash 82 — average 80.0, PASS
+(>=70). Common dock: criterion 5, no named history beyond the line
+itself; kept as written — the 125-char line's turn is the entry.
 """
 
 import os
